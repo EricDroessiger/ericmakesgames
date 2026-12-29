@@ -1,6 +1,6 @@
 
 <!DOCTYPE html5>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8"> <!-- Europa -->
   <!--<meta charset="U+66DC">--> <!-- Japan -->
@@ -92,22 +92,15 @@
           <div class="one-half column">
             <h2>Project Description</h2>
             <p>
-              Muscle Magic was my 3rd year team project at university going through a full development cycle over a whole year.
-              Developed for Nintendo Switch and PC. Released on Steam in 2019.
+              <b>I redesigned the score screen based on player feedback and built level mechanics and game modes.</b></br></br>
+              Muscle Magic was my 3rd year team project at Breda University and went through a full development cycle over a whole year.
+              It was developed for Nintendo Switch and PC and released on Steam in 2019.
               </br></br>
             </p>
             <h2>Project Pitch</h2>
             <p>
-              In <b>Muscle Magic</b>, you and your friends play as muscular wizards, trying to be the sexiest, magic flexing, bodybuilder on the field.
-              </br></br>
-              To become this, the wizards flex-cast magic spells at each other, in a duel to eliminate the competition and be the best bodybuilding wizard left standing!
-              </br></br>
-              The spells they flex at each other are as goofy as they are themselves (don’t tell them, they have tender souls).
-              </br></br>
-              Parts of the stages will buckle underneath the weight of these burly men, as they toss each other into the surroundings, breaking them.
-              Flexing for the gram? More like <b>Flexlakazam!</b>
-              </br></br>
-
+              In <b>Muscle Magic</b>, you and your friends play as bodybuilding wizards who flex to cast spells.
+              Knock out the competition while the arena breaks apart around you, and be the last wizard standing.
             </p>
           </div>
         </div>
@@ -124,211 +117,157 @@
   <div class="row">
     <h2>My Contribution</h2>
   </div>
-  
+
   <div class="row">
     <div class="one-half column">
-      <p>
-        During this project I specialized in tech design, working on level mechanics, game modes, as well as designing and implementing parts of the UI.
-      </p>
-
-      <b>My tasks on this project included:</b>
+      <p>I specialized in technical design and was also responsible for the score and victory screens.</p>
       <ul class="list">
-        <li>Prototyped and implemented interactive level mechanics for the level designers.</li>
-        <li>Working on the overarching systems while keeping the game stable (game modes, round system, keeping score etc.)</li>
-        <li>Designing and scripting modular UI elements like the score & victory screens and various transitions.</li>
-        <li>Maintaining a clean game script for good game performance. Working with Switch hardware constraints</li>
+        <li><b>UI/UX</b>: designed and scripted modular UI elements like the score and victory screens and their transitions</li>
+        <li><b>Level mechanics</b>: prototyped and implemented interactive mechanics for the level designers</li>
+        <li><b>Game systems</b>: built game modes, the round system and score keeping while keeping the game stable</li>
+        <li><b>Performance</b>: kept the game scripts clean and worked within the hardware limits of the Nintendo Switch</li>
       </ul>
+    </div>
+    <div class="one-half column">
+      <a href="assets/portfolio/musclemagic/web/mm-large-screenshot2_1280x.png" target="blank">
+        <img class="full column" src="assets/portfolio/musclemagic/web/mm-large-screenshot2_1280x.png" alt="City level" loading="lazy">
+      </a>
+      <p>Top left: character knocked back by one of the moving cars. Middle: Effect Field</p>
+    </div>
   </div>
-  <div class="six columns">
-    <a href="assets/portfolio/musclemagic/web/mm-large-screenshot2_1280x.png" target="blank">
-      <img class="full column" src="assets/portfolio/musclemagic/web/mm-large-screenshot2_1280x.png" alt="City Level">
-    </a>
-    <p>Top left: Character knocked back by one of the moving cars. Middle: Effect Field </p>
-  </div>
-</div>
 </section>
 
-
-<!--
-
-<section id="conclusion" class="container">
-  <h2>Tech Design Process</h2>
-
+<section id="uiux" class="container">
   <div class="row">
-    <div class="six columns">
-      <img class="full column" src="assets/portfolio/musclemagic/web/mm-large-screenshot1_1920x.png" alt="Character Concept Drawing">
-      <p></p>
-    </div>
-    <div class="six columns">
-      <h4>Design Goal</h4>
-      <p>
-        Our goal was that level mechanics should offer a twist to the standard gameplay and help create memorable moments while being easy to understand.
-      </p>
-    </div>
+    <h2>UI/UX: Score Screen</h2>
   </div>
+
   <div class="row">
-    <div class="six columns">
-      <h4>Research & Implementation</h4>
-      <p>
-        After coming up with a mechanic, my first goal is to understand the needs of the level and combat designers to define the system before creating it. It's also important to spend time researching ways to implement the feature and asking programmers for advice depending on the complexity.
-      </p>
+    <div class="one-half column">
+      <p><b>Problem</b><br>Our first version showed the score in the game world, with dumbbells and the height of the players. Feedback showed that this wasn’t clear to everyone.</p>
+      <p><b>Goals</b><br>Show who won the round and what is still needed to win, interrupt the game as little as possible, and keep the humor.</p>
+      <p><b>Research</b><br>I analyzed Move or Die, Four Swords Adventures and Super Mario Party. Height differences look good, but numbers and clear labels are easier to read.</p>
     </div>
-    <div class="six columns">
-      <img class="full column" src="assets/portfolio/musclemagic/web/mm-large-screenshot2_1280x.png" alt="City Level">
-      <p>Top left: Character knocked back by on of the moving cars. Middle: Effect Field </p>
+    <div class="one-half column">
+      <p><b>Solution</b><br>A simplified 2D UI with 3D characters. Each player has a name and a row of dumbbells that fills up with every round won.</p>
+      <p><b>Decision</b><br>Big effects like confetti belong to the victory screen. In the score screen they could make players think they had already won.</p>
+      <p><a href="https://drive.google.com/drive/folders/1XhYTrtJZq6NpvqEJXDDDy9ElQaMKOeva?usp=sharing" target="_blank" rel="noopener">See the research</a></p>
     </div>
   </div>
 
+  <div class="row" style="margin-top: 2em;">
+    <div class="full column">
+      <div class="videoContainer">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/bfyiOki4D8g" title="Score screen of Muscle Magic" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+      <p>The score screen in the game</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="one-half column">
+      <a href="assets/portfolio/musclemagic/mm-large-screenshot1_1280x.png" target="blank">
+        <img class="full column" src="assets/portfolio/musclemagic/mm-large-screenshot1_1280x.png" alt="Reusable score widget for one player" loading="lazy">
+      </a>
+      <p>One reusable widget per player</p>
+    </div>
+    <div class="one-half column">
+      <a href="assets/portfolio/musclemagic/mm-large-screenshot2_1280x.png" target="blank">
+        <img class="full column" src="assets/portfolio/musclemagic/mm-large-screenshot2_1280x.png" alt="Score screen layout with four player widgets" loading="lazy">
+      </a>
+      <p>The same widget in the layout for four players</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="one-half column">
+      <div class="videoContainerSmall">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/JD14lwKXjaI" title="Victory screen of Muscle Magic" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="one-half column">
+      <h4>Victory Screen</h4>
+      <p>The victory screen needed to work with different team sizes and character customizations. We iterated on it until it had the right visual impact and ended a match on a high note.</p>
+    </div>
+  </div>
 </section>
 
--->
-
-<section id="conclusion" class="container">
-  <h2>Tech Highlights</h2>
+<section id="techdesign" class="container">
+  <div class="row">
+    <h2>Game & Tech Design</h2>
+  </div>
 
   <div class="row">
-    <div class="six columns">
-      <img class="full column" src="assets/portfolio/musclemagic/mm-bp-screenshot01.png" alt="Effect Field Blueprint">
-      <p>Improved Effect Field Blueprint </br></br></p>
+    <div class="one-half column">
+      <h4>Level mechanic: Effect Field</h4>
+      <p>One level mechanic I worked on was a field that applies an effect to the players inside. It had to support multiple effects and switch between them.</p>
+      <p>An interesting challenge was the damage buff: spells had to know that the player who cast them was standing inside the field.</p>
     </div>
-    <div class="six columns">
-      <h4>Creating Tools</h4>
-      <p>
-        One level mechanic I worked on was a field applying an effect to the players inside.
-        It had to fit multiple effects and could change between them. A very interesting challenge was to apply a damage buff to spells shot since I had to communicate a change to the spell via the player inside the field.
-      </p>
+    <div class="one-half column">
+      <a href="assets/portfolio/musclemagic/mm-bp-screenshot01.png" target="blank">
+        <img class="full column" src="assets/portfolio/musclemagic/mm-bp-screenshot01.png" alt="Effect Field Blueprint" loading="lazy">
+      </a>
+      <p>Effect Field Blueprint</p>
     </div>
   </div>
 
   <div class="row">
-    <div class="six columns">
+    <div class="one-half column">
       <div class="videoContainerSmall">
-        <iframe width="100%" height="315" src="https://www.youtube.com/embed/hkKb1VXw_5k" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/hkKb1VXw_5k" title="Effect Field changing its effect" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
       </div>
-      <p>Functionality for changing intervals</p>
+      <p>Effect changes over time</p>
     </div>
-    <div class="six columns">
+    <div class="one-half column">
       <div class="videoContainerSmall">
-        <iframe width="100%" height="315" src="https://www.youtube.com/embed/Hb8HX9pY4Wo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/Hb8HX9pY4Wo" title="Effect Field increasing damage" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
       </div>
-      <p> Functionality to increase damage</p>
+      <p>Effect increases damage</p>
     </div>
   </div>
-
-
 
   <div class="row">
     <div class="one-half column">
       <h4>Game Modes & Teams</h4>
-      <p>
-        Part of my tasks was implementing teams into the gameplay and ensuring the game kept track of the score. 
-        I decided to add a team color to the customization data to simplify player choice and data handling.
-      </p>
+      <p>I implemented teams and made sure the game kept track of the score. I added the team color to the customization data to simplify both the player’s choice and the data handling.</p>
     </div>
-
     <div class="one-half column">
       <a href="assets/portfolio/musclemagic/mm-large-deathmatch.png" target="blank">
-        <img class="full column" src="assets/portfolio/musclemagic/mm-large-deathmatch.png" alt="Deathmatch GameMode">
+        <img class="full column" src="assets/portfolio/musclemagic/mm-large-deathmatch.png" alt="Deathmatch game mode Blueprint" loading="lazy">
       </a>
+      <p>Victory condition of the Deathmatch mode</p>
     </div>
-     <!-- <img class="six columns" src="assets/portfolio/musclemagic/mm-gamemode-diagram.png" alt="Game Mode diagram">
-      <p>UML Diagram to select different Game Modes</p> -->
-      
   </div>
 
   <div class="row">
     <div class="one-half column">
       <h4>Handling Data</h4>
-      <p>
-        Part of working on game modes included knowing where to store data and when to trigger something in the GameInstance or GameMode.
-        For example: Ensuring that each team's score is being tracked over multiple rounds.
-      </p>
+      <p>Working on game modes included knowing where to store data and when to trigger something in the GameInstance or GameMode, for example to track each team’s score over multiple rounds.</p>
     </div>
-    
     <div class="one-half column">
       <a href="assets/portfolio/musclemagic/mm-large-datahandling.png" target="blank">
-        <img class="full column" src="assets/portfolio/musclemagic/mm-large-datahandling.png" alt="Data handling over GameMode and GameInstance">
+        <img class="full column" src="assets/portfolio/musclemagic/mm-large-datahandling.png" alt="Data handling over GameMode and GameInstance" loading="lazy">
       </a>
-    </div>
-      
-  </div>
-
-</section>
-
-
-<section id="conclusion" class="container">
-  <h2>UI/UX Highlights</h2>
-  <div class="row">
-
-    <div class="six columns">
-      <h4>Score Screen</h4>
-      <p>
-        Due to our limited team size, I also got around to designing and implementing the UI/UX for our score and victory screens as well as the transition animations between those.
-        The score UI in particular had multiple iterations. Initially, we tried to display the visuals in the game world and theme the wins with "dumbbells" and the height of the players inspired by games like Move or Die. 
-        However, this wasn't clear to all players so <a href="https://drive.google.com/drive/folders/1XhYTrtJZq6NpvqEJXDDDy9ElQaMKOeva?usp=sharing"><b>I did more research and implemented a simplified 2D UI with 3D characters.</b></a>
-      </p>
-    </div>
-    <div class="six columns">
-      <div class="videoContainerSmall">
-        <iframe width="100%" height="315" src="https://www.youtube.com/embed/bfyiOki4D8g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="one-third column">
-      <a href="assets/portfolio/musclemagic/mm-large-screenshot1_1280x.png" target="blank">
-        <img class="full column" src="assets/portfolio/musclemagic/mm-large-screenshot1_1280x.png" alt="Base UI">
-      </a>
-    </div>
-    
-    <div class="one-third column">
-      <a href="assets/portfolio/musclemagic/mm-large-screenshot2_1280x.png" target="blank">
-        <img class="full column" src="assets/portfolio/musclemagic/mm-large-screenshot2_1280x.png" alt="Canvas with 4 players">
-      </a>
-    </div>
-
-    <div class="one-third column">
-      <a href="assets/portfolio/musclemagic/mm-large-screenshot3_1280x.png" target="blank">
-        <img class="full column" src="assets/portfolio/musclemagic/mm-large-screenshot3_1280x.png" alt="Canvas with 3 players during testing">
-      </a>
-    </div>
-
-  </div>
-
-
-  <div class="row" style="margin-top: 2em;">
-    <div class="six columns">
-      <div class="videoContainerSmall">
-        <iframe width="100%" height="315" src="https://www.youtube.com/embed/JD14lwKXjaI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-    </div>
-    <div class="six columns">
-      <h4>Victory Screen</h4>
-      <p>
-        The victory screen needed to accommodate various team sizes and character customizations. We iterated on this multiple times until we felt it had the right visual impact and ended a match with a high beat.
-      </p>
+      <p>Data handling between GameMode and GameInstance</p>
     </div>
   </div>
 </section>
-
 
 <section id="conclusion" class="container">
   <div class="row">
-    <h2 class="text-caps">Lessons Learned</h2>
+    <h2>Lessons Learned</h2>
   </div>
+
   <div class="row">
-    <ul class="list">
-      <li>Build UI/UX modularly and efficiently </li>
-      <li>Handle data across the engine efficiently and keeping it persistent between game rounds</li>
-      <li>Provide useful tools to our level designers through quick prototyping and iterating</li>
-    </ul>
+    <div class="full column">
+      <ul class="list">
+        <li>Build UI/UX modularly and efficiently</li>
+        <li>Handle data across the engine efficiently and keep it persistent between rounds</li>
+        <li>Support level designers with useful tools through quick prototyping and iteration</li>
+      </ul>
+    </div>
   </div>
-
 </section>
-
-<!-- next section -->
-
 
 <footer >
   <ul class="footerNav flex-grid">

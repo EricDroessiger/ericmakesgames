@@ -1,6 +1,6 @@
 
 <!DOCTYPE html5>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8"> <!-- Europa -->
   <!--<meta charset="U+66DC">--> <!-- Japan -->
@@ -68,7 +68,7 @@
               </tr>
               <tr>
                 <td><em><u>My Role(s)</u></em></td>
-                <td>Gameplay Designer</td>
+                <td>Gameplay Designer, responsible for UI in the last 8 months</td>
               </tr>
               <tr>
                 <td><em><u>Platform</u></em></td>
@@ -158,8 +158,171 @@
         <li><b>Implementation</b>: built and tuned gameplay directly in Unreal using Blueprints and the Gameplay Ability System (GAS).</li>
         <li><b>Collaboration</b>: partnered with programmers to expand tools and with artists to align gameplay readability with visuals.</li>
         <li><b>Workshops</b>: contributed to team-wide sessions (e.g., boss design) and documented workflows for cross-discipline alignment.</li>
-        <li><b>UI Implementation</b>: implemented and polished UI features during late production to ensure consistency and clarity.</li>
+        <li><b>UI Design</b>: took over responsibility for the game’s UI during late production, from user flows and prototypes to implementation.</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+
+<section id="uiDesign" class="container">
+  <div class="row">
+    <h2>UI Design</h2>
+  </div>
+
+  <div class="row">
+    <div class="one-half column">
+      <p>
+        During the last 8 months of production I was <b>responsible for the game’s UI</b>.
+        I mapped the menu structure and user flows in Miro, created wireframes and clickable prototypes in Adobe XD, and built the final layouts and interactions in Unreal Engine.
+      </p>
+      <p>
+        An external UI artist designed the visuals for the major screens. I made these screens work in the game, added missing functionality, and designed new screens wherever the original mockups didn’t cover a case.
+      </p>
+    </div>
+
+    <div class="one-half column">
+      <b>My UI work included:</b>
+      <ul class="list">
+        <li><b>Menus</b>: co-designed the map, shop, gamma and settings screens, created the main menu and Plankton’s challenge screen</li>
+        <li><b>HUD</b>: co-designed the HUD with a focus on player hints, health UI and the targeting UI for abilities like Patrick’s throw and pull</li>
+        <li><b>Menu flows</b>: reviewed the flows, found edge cases and solved them together with programming</li>
+        <li><b>Documentation</b>: wrote user stories and kept the UI documentation up to date</li>
+      </ul>
+    </div>
+  </div>
+
+  <style>
+    .hudList, .hudList li { list-style: decimal outside !important; }
+    .hudShot { position: relative; }
+    .hudShot img { display: block; width: 100%; }
+    .hudShot span {
+      position: absolute; transform: translate(-50%, -50%);
+      width: 1.8em; height: 1.8em; line-height: 1.8em; border-radius: 50%;
+      font-size: 11px; font-weight: bold; text-align: center;
+      color: #222; background: #fff; box-shadow: 0 0 0 2px #222;
+      pointer-events: none;
+    }
+    @media (min-width: 750px) { .hudShot span { font-size: 16px; } }
+  </style>
+
+  <div class="row">
+    <h4>HUD elements I co-designed</h4>
+    <p>HUD elements are shown dynamically: they appear when the gameplay needs them and stay out of the way when it doesn’t.</p>
+    <div class="hudShot">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_hud.jpg" target="blank">
+        <img src="assets/portfolio/purplelamp/screenshots/ui_hud.jpg" alt="HUD during a boss fight with six numbered UI elements" loading="lazy">
+      </a>
+      <span style="left:3%; top:10.4%;">1</span>
+      <span style="left:29.5%; top:10.4%;">2</span>
+      <span style="left:72%; top:5.5%;">3</span>
+      <span style="left:28%; top:29%;">4</span>
+      <span style="left:71%; top:69%;">5</span>
+      <span style="left:59.5%; top:45%;">6</span>
+    </div>
+  </div>
+  <div class="row" style="margin-top: 1em;">
+    <div class="one-half column">
+      <ol class="list hudList" start="1">
+        <li><b>Character swap</b>: shows the active character and the button to switch</li>
+        <li><b>Player health</b>: remaining health at a glance</li>
+        <li><b>Boss health bar</b>: name and remaining health of the boss</li>
+      </ol>
+    </div>
+    <div class="one-half column">
+      <ol class="list hudList" start="4">
+        <li><b>Quest message</b>: the current objective</li>
+        <li><b>Player hint</b>: appears on game events, e.g. to teach an ability</li>
+        <li><b>Targeting</b>: shows what is in reach and what the player can do with it</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="row">
+    <h4>How the HUD supports the player</h4>
+    <p>
+      Looking at the result through <a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">Jakob Nielsen’s usability heuristics</a>, three of them describe our approach well:
+    </p>
+  </div>
+  <div class="row">
+    <div class="one-third column">
+      <p><b>Visibility of system status</b></p>
+      <p>The targeting UI changes its state when the player can grapple a target or throw one object at another. Players see what is possible before they press a button.</p>
+    </div>
+    <div class="one-third column">
+      <p><b>Aesthetic and minimalist design</b></p>
+      <p>Targeting only appears when something relevant is within reach. The rest of the time the screen belongs to the game.</p>
+    </div>
+    <div class="one-third column">
+      <p><b>Help and documentation</b></p>
+      <p>Hints are triggered by game events. Many of them are tutorials that explain an ability in context, without interrupting the flow of play.</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <h4>Menus and screens I co-designed</h4>
+    <p>The same heuristics help to explain the menus. Four of them stand out:</p>
+  </div>
+  <div class="row">
+    <div class="one-half column">
+      <p><b>Consistency and standards</b></p>
+      <p>All tabs share the same navigation bar, the selected entry looks the same in every menu list, and “Back” always sits in the same corner.</p>
+    </div>
+    <div class="one-half column">
+      <p><b>User control and freedom</b></p>
+      <p>Players can always go back. The gamma screen can be reset to its defaults and changed again at any point in the game.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="one-half column">
+      <p><b>Recognition rather than recall</b></p>
+      <p>The matching button is shown right next to each action. The settings show the full controller layout, color coded per character.</p>
+    </div>
+    <div class="one-half column">
+      <p><b>Flexibility and efficiency of use</b></p>
+      <p>Shortcuts on the map take players straight to the Floating Patty or to the side quests of an area.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_map1.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ui_map1.jpg" alt="Map overview" loading="lazy">
+      </a>
+      <p><b>Map</b>: overview of the areas</p>
+    </div>
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_map2.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ui_map2.jpg" alt="Map detail view of Goldfish Island" loading="lazy">
+      </a>
+      <p><b>Map detail</b>: active quest and collectibles per area</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_shop.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ui_shop.jpg" alt="Shop screen" loading="lazy">
+      </a>
+      <p><b>Shop</b>: categories, prices, locked items and progress</p>
+    </div>
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_gammascreen.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ui_gammascreen.jpg" alt="Gamma correction screen" loading="lazy">
+      </a>
+      <p><b>Gamma screen</b>: one setting with a clear visual reference</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_mainmenu.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ui_mainmenu.jpg" alt="Main menu" loading="lazy">
+      </a>
+      <p><b>Main menu</b>: entry point with a clear focus state</p>
+    </div>
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ui_settings.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ui_settings.jpg" alt="Settings screen with controller layout" loading="lazy">
+      </a>
+      <p><b>Settings</b>: controls mapped to the game controller, color coded per character</p>
     </div>
   </div>
 </section>
@@ -192,6 +355,26 @@
     </div>
   </div>
 
+  <div class="row" style="margin-top: 2em;">
+    <div class="one-half column">
+      <h4>Example: Patrick’s digging ability</h4>
+      <p>
+        I <b>designed and prototyped</b> this ability. It works with one button and the left stick, so it is easy to pick up:
+      </p>
+      <ul class="list">
+        <li><b>Press</b>: Patrick jumps and drills into the ground.</li>
+        <li><b>Hold and move the stick</b>: he digs forward below the surface.</li>
+        <li><b>Release</b>: he bursts out of the ground and launches enemies above him.</li>
+      </ul>
+    </div>
+    <div class="one-half column">
+      <a href="assets/portfolio/purplelamp/screenshots/ability_digging.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/purplelamp/screenshots/ability_digging.jpg" alt="Sketch of Patrick's digging ability: press to dig, hold to move underground, release to burst out" loading="lazy">
+      </a>
+      <p>Artwork by Gaetano Leonardi, Art Director at Purple Lamp</p>
+    </div>
+  </div>
+
   <div class="row">
     <h2>Boss Design</h2>
   </div>
@@ -220,6 +403,67 @@
     </div>
 
     
+  </div>
+
+  <div class="row" style="margin-top: 2em;">
+    <div class="one-half column">
+      <h4>Core principle</h4>
+      <p>
+        <b>The boss fight is a final exam for the mechanics the player has learned.</b>
+        Every attack asks for an ability from the level: jump, burrow, grapple, throw or karate kick. One character may evade an attack easily, but swapping to the other deals damage more effectively.
+      </p>
+      <p>
+        I kept the time pressure low on purpose. Several windows to respond make the fight forgiving and give players room to learn.
+      </p>
+    </div>
+    <div class="one-half column">
+      <div class="videoContainerSmall">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/YsGbYEOIBJg?start=5105" title="Gameplay of The Dutchman’s Chest boss fight" frameborder="0" loading="lazy" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p>The finished boss fight (<a href="https://www.youtube.com/watch?v=YsGbYEOIBJg&t=5105s" target="_blank" rel="noopener">starts at 1:25:05</a>)</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <h4>Three phases</h4>
+  </div>
+  <div class="row">
+    <div class="one-third column">
+      <p><b>1. Learn</b></p>
+      <p>A short phase that teaches how to damage the boss. It circles the arena first, so players can get used to the space.</p>
+    </div>
+    <div class="one-third column">
+      <p><b>2. Apply</b></p>
+      <p>The same attacks with more intensity. Players use what they just learned: kick back rockets and throw barrels at the boss.</p>
+    </div>
+    <div class="one-third column">
+      <p><b>3. Master</b></p>
+      <p>A final twist: the boss moves to the center and fires rotating beams. Faces appear on the chest to announce the attack.</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="one-half column">
+      <h4>Challenge: a tight animation budget</h4>
+      <p>
+        The budget for animations put the boss at risk. Together with Art and our Game Director I looked for a simpler solution:
+      </p>
+      <ul class="list">
+        <li>A base movement that only needs basic animations</li>
+        <li>Attacks split into simpler move sets with less complex animations each</li>
+      </ul>
+      <p>The boss stayed in the game.</p>
+    </div>
+    <div class="one-half column">
+      <h4>Workflow: designers can iterate on their own</h4>
+      <p>
+        In the boss feature team we decided to keep boss abilities in Blueprints instead of converting them to C++. One of our programmers then introduced a clear structure for it.
+      </p>
+      <ul class="list">
+        <li>Designers could adjust boss behavior without waiting for programming</li>
+        <li>Later boss fights could be adapted by a single designer</li>
+      </ul>
+    </div>
   </div>
 
 </section>

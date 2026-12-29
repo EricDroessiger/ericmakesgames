@@ -1,5 +1,5 @@
 <!DOCTYPE html5>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8"> <!-- Europa -->
   <!--<meta charset="U+66DC">--> <!-- Japan -->
@@ -83,7 +83,7 @@
               </tr>
               <tr>
                 <td><em><u> Website</u></em></td>
-                <td><a href="https://igad.itch.io/bioside"/>igad.itch.io/bioside</td>
+                <td><a href="https://igad.itch.io/bioside">igad.itch.io/bioside</a></td>
               </tr>
               <tr>
                 <td><em><u> Status</u></em></td>
@@ -95,11 +95,10 @@
           <div class="one-half column">
             <h2>Description</h2>
             <p>
-              Bioside was the final project in my 2nd year of university.</br></br>
+              <b>I designed the VR interface and reduced motion sickness through research and testing.</b></br></br>
+              Bioside is a VR game that combines shooting and Zero-G movement. The goal was to create innovative movement in virtual reality without losing the pace of a shooter.
+              It was the final project of my 2nd year at Breda University.</br></br>
               <em>Recognition:</em> NHTV - Best Visuals Y2
-              </br></br>
-              Bioside is a VR game combining shooting and Zero-G movement into an action-packed experience. The main goal was to create innovative movement in virtual reality while merging elements of the shooter genre.
-              Therefore, we took inspiration from other VR games like Lone Echo and Robo Recall, to create interesting movement, while still delivering action-packed combat.
             </p>
           </div>
         </div>
@@ -114,151 +113,132 @@
   <div class="row">
     <h2>My Contribution</h2>
   </div>
-    <div class="row">
-      <div class="one-half column">
-        <p>
-          During the project, I was working as a UI/UX Designer and Scrum Master.
-        </p>
 
-        <b>My tasks on this project included:</b>
-        <ul class="list">
-          <li>Creating a concept with the team based around a project brief</li>
-          <li>Pitching the game concept</li>
-          <li>Researched and balanced movement to prevent motion sickness.</li>
-          <li>Researched, designed and implemented UI/UX elements like weapon holsters, bloody screen</li>
-          <li>Gained experience on how to implement and balance haptic feedback in UE4.</li>
-          <li>Facilitated agile development in the team using Scrum and Jira.</li>
-        </ul>
-
-    </div>
-    <div class="six columns">
-    <img class="full column" src="assets/portfolio/bioside/web/concept_01_600x.png" alt="Whiteboard concept"><p>All concepts we brainstormed and pitched within the team.</p>
-    </div>
-  </div>
-</section>
-
-<section class="container">
   <div class="row">
     <div class="one-half column">
-        <h2>Player Interface</h2>
+      <h4>UI/UX Design</h4>
+      <ul class="list">
+        <li><b>VR interface</b>: researched, designed and implemented UI in 3D space, such as weapon holsters and damage feedback</li>
+        <li><b>Player comfort</b>: researched and balanced the movement to prevent motion sickness</li>
+        <li><b>Haptics</b>: implemented and balanced haptic feedback in Unreal Engine 4</li>
+      </ul>
+    </div>
+    <div class="one-half column">
+      <h4>Game Design & Team</h4>
+      <ul class="list">
+        <li><b>Concept</b>: developed the game concept with the team based on a project brief and pitched it</li>
+        <li><b>Movement</b>: tuned the Zero-G movement for a VR shooter</li>
+        <li><b>Scrum Master</b>: facilitated agile development in a team of 19 using Scrum and Jira</li>
+      </ul>
     </div>
   </div>
-  <div class="row">
-    <img class="full column" src="assets/portfolio/bioside/web/vr_wireframe_1280x.png" alt="UI Mockup">
-    <p>
-      A visual mockup of the UI created in Affinity Designer. In the game, the elements are placed in 3D space to ensure the player can read important information with ease.
-    </p>
-  </div>
-
 </section>
-<!-- next section -->
 
-<section id="production" class="container">
-  
+<section id="interface" class="container">
   <div class="row">
-    <div class="full column"></div>
-    <h2>Achievements</h2>
-      <h3>3D UI</h3>
-      <p>
-        A special challenge was to create 3D UI elements in UE4 since the UI tools only support transparency in 2D.
-        To create a simple bloody screen one of the artists had to create a sphere with a hole that is placed in front of the camera.
-      </p>
-    </div>
-
-    <div class="full column image-gallerie">
-      <img class="six columns" src="assets/portfolio/bioside/web/bloodyscreen_sphere_760x.png" alt="bloodyscreen sphere wireframe">
-      <img class="six columns" src="assets/portfolio/bioside/web/ingame_sphere_600x.png" alt="visual bloodyscreen sphere">
-    </div>
+    <h2>Designing an Interface for VR</h2>
   </div>
 
   <div class="row">
     <div class="full column">
-      
-      <h3>Motion Sickness</h3>
-      <p>
-        Considering the main inspiration came from the already successful "Lone Echo Multiplayer" and "Robo Recall" our team was able to create a good base. 
-      </br></br>
-        To reduce motion sickness even further, I researched the topic and had an in-depth look at other titles to find out which good and bad techniques they used and applied them to our game.
-      </br></br>
-        An assumption at the start was that a "helmet visual" would help the player have a point of reference when moving in the Zero-G environment. 
-        However, it turned out that the player's movement speed needed different speed limits for A: When the player moves due to a physical action like grabbing a wall and pulling himself, and B: when the player would use thrusters via the joysticks on the VR controllers. With this change and multiple balancing passes to know at which speed limits motion sickness "begins" the game was even playable by professors at our university who were more prone to motion sickness.
-       
-      </p>
+      <p>In VR there is no fixed screen for a classic HUD. I started with a simple question: <b>what does the player need to know, and where would they look for it?</b></p>
     </div>
-    <!-- <img class="six columns" src="assets/portfolio/bioside/web/production_01_900x.png" alt="bloodyscreen sphere wireframe"> -->
   </div>
-<!--
+
   <div class="row">
-    <div class="six columns">
-      
-      <h3>Scrum Process</h3>
-      <p>
-        I found it very challenging to consistently maintain the Scrum process since the whole team was new to the tool and needed support in understanding the tool. In addition, this was my first time working with 18 other people in a team.
-        Depending on the team next Year, we might want to simplify the Scrum Process and use weekly Sprints instead of fortnightly sprints to iterate on the Project and Production Process itself.
-      </p>
+    <div class="one-third column">
+      <a href="assets/portfolio/bioside/web/ui_sketch_1280x.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/bioside/web/ui_sketch_1280x.jpg" alt="Paper sketch with a list of player information and a first layout" loading="lazy">
+      </a>
+      <p><b>1. Sketch</b>: list of the information the player needs, such as health, holsters and speed, and a first layout</p>
     </div>
-    <img class="six columns" src="assets/portfolio/bioside/web/production_01_900x.png" alt="bloodyscreen sphere wireframe">
+    <div class="one-third column">
+      <a href="assets/portfolio/bioside/web/vr_wireframe_1280x.png" target="blank">
+        <img class="full column" src="assets/portfolio/bioside/web/vr_wireframe_1280x.png" alt="Mockup of the VR interface with holsters, thruster fuel and 3D marker" loading="lazy">
+      </a>
+      <p><b>2. Mockup</b>: visual design in Affinity Designer with holsters at shoulders and hips, thruster fuel and objective markers</p>
+    </div>
+    <div class="one-third column">
+      <a href="assets/portfolio/bioside/web/ui_engine_1280x.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/bioside/web/ui_engine_1280x.jpg" alt="Speed and health values attached to the VR camera in Unreal Engine" loading="lazy">
+      </a>
+      <p><b>3. Engine</b>: health and speed placed in 3D space around the player in Unreal Engine 4</p>
+    </div>
   </div>
--->
-  
 </section>
-<!-- next section -->
 
-<!-- Large Screenshot
-<div id="contact" class="row">
-  <img class="full column" src="assets/portfolio/bioside/web/promo_title1_1920x.png" alt="Screenshot Level 7">
-</div>
--->
+<section id="comfort" class="container">
+  <div class="row">
+    <h2>Challenge: Motion Sickness</h2>
+  </div>
 
-<!--
+  <div class="row">
+    <div class="one-half column">
+      <p><b>Problem</b><br>Moving freely in Zero-G can quickly cause motion sickness in VR.</p>
+      <p><b>Research</b><br>I researched the topic and analyzed other VR games such as Lone Echo and Robo Recall to see which techniques work and which don’t.</p>
+      <p><b>Assumption</b><br>A visible helmet would give players a point of reference and reduce the problem.</p>
+    </div>
+    <div class="one-half column">
+      <p><b>Finding</b><br>The movement speed mattered more. Players needed different limits depending on how they move.</p>
+      <p><b>Solution</b><br>Separate speed limits for physical movement, like grabbing a wall and pulling yourself forward, and for the thrusters on the controllers. I balanced both in several passes.</p>
+      <p><b>Result</b><br>Even professors at our university who were more prone to motion sickness could play the game.</p>
+    </div>
+  </div>
+</section>
+
+<section id="feedback" class="container">
+  <div class="row">
+    <h2>Feedback the Player Can See and Feel</h2>
+  </div>
+
+  <div class="row">
+    <div class="one-half column">
+      <h4>Damage feedback in 3D</h4>
+      <p>The UI tools of Unreal Engine 4 only supported transparency in 2D. Together with one of our artists we found a workaround: a sphere with an opening, placed in front of the camera. It tints the edges of the view and keeps the center clear.</p>
+    </div>
+    <div class="one-half column">
+      <h4>Haptic feedback</h4>
+      <p>I implemented and balanced haptic feedback for the controllers, so that actions in the game are not only visible but can also be felt.</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="one-third column">
+      <a href="assets/portfolio/bioside/web/bloodyscreen_sphere_760x.png" target="blank">
+        <img class="full column" src="assets/portfolio/bioside/web/bloodyscreen_sphere_760x.png" alt="Wireframe of the sphere in front of the VR camera" loading="lazy">
+      </a>
+      <p>Sphere in front of the camera</p>
+    </div>
+    <div class="one-third column">
+      <a href="assets/portfolio/bioside/web/ingame_sphere_600x.png" target="blank">
+        <img class="full column" src="assets/portfolio/bioside/web/ingame_sphere_600x.png" alt="Damage feedback sphere in the engine" loading="lazy">
+      </a>
+      <p>Damage feedback in the engine</p>
+    </div>
+    <div class="one-third column">
+      <a href="assets/portfolio/bioside/web/haptic_curve.jpg" target="blank">
+        <img class="full column" src="assets/portfolio/bioside/web/haptic_curve.jpg" alt="Haptic feedback curves for frequency and amplitude" loading="lazy">
+      </a>
+      <p>Haptic curves for a weapon: frequency and amplitude</p>
+    </div>
+  </div>
+</section>
+
 <section id="conclusion" class="container">
   <div class="row">
-    <h2 class="text-caps">Lessons Learned</h2>
+    <h2>Lessons Learned</h2>
   </div>
 
   <div class="row">
-    <div class="six columns">
-    <h3>What to keep doing?</h3>
-    <ul class="list">
-      <li>
-        Challenging at first was playtesting the game in VR as not everybody had a VR ready computer and we only had 2 headsets.
-        After convincing other team members, we solved it by having one dedicated Computer for general testing. This way, every team member had the chance to test their work.
-      </li>
-      <li>
-        Playtesting and balancing for motion sickness wasn't a very pleasant experience but helped immensely understanding it better and lowered complaints about motion sickness a lot.
-      </li>
-      <li>
-        Considering the amount of time, we managed to create a small but very cool experience for the player.
-        The enthusiasm kept us going, wanting to improve the game, while we made sure to keep a good work balance.
-      </li>
-    </ul>
+    <div class="full column">
+      <ul class="list">
+        <li><b>Make testing easy</b>: we only had two headsets, so we set up one dedicated computer where everyone could test their work.</li>
+        <li><b>Test assumptions early</b>: our first idea against motion sickness was not the one that helped most.</li>
+        <li><b>Principles before practices</b>: as Scrum Master I learned to adapt the process to the team instead of following every recommended practice.</li>
+      </ul>
     </div>
-
-
-    <div class="six columns">
-    <h3>What to do better next time?</h3>
-    <ul class="list">
-      <li>
-        Personally, I learned that for some tasks I just need to get started instead of overthinking something.
-        By improving this I can get feedback faster and more often, improving my work more.
-      </li>
-      <li>
-        I still think the game could be better if made sure to have the different mechanics interact with each other more, creating a more playful experience.
-        However, considering the short timeframe I'm proud of what we managed to accomplish.
-      </li>
-      <li>
-        As Scrum Master, I learned that I should never focus too much on recommended practices and give the principles of Agile Development the highest priority.
-      </li>
-    </ul>
-    </div>
-
   </div>
 </section>
-
-
-<!-- next section -->
-
-<!--<div class="button button-primary">Hallo</div>-->
 
 <footer >
   <ul class="footerNav flex-grid">
